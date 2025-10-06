@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>Contact — ATOZ Zone</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="site-header small"><div class="container header-inner"><h1 class="logo"><a href="index.html">OneZ <span>Bangladesh</span></a></h1></div></header>
+<main class="container"><h2>Contact Us</h2>
+<form id="contact-form">
+<label>Name</label><input id="cname" required>
+<label>Email or Phone</label><input id="ccontact" required>
+<label>Message</label><textarea id="cmsg" rows="5" required></textarea>
+<button class="btn" type="submit">Send</button>
+</form>
+<div id="cres"></div>
+</main>
+<footer class="site-footer"><div class="container"><p>© <span id="year4"></span> OneZ Bangladesh — ATOZ Zone</p></div></footer>
+<script>
+document.getElementById('contact-form').addEventListener('submit',function(e){e.preventDefault();document.getElementById('cres').textContent='Thanks! We received your message.';document.getElementById('contact-form').reset();});
+</script>
+</body>
+</html>

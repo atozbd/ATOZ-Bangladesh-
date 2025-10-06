@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>OneZ Bangladesh — ATOZ Zone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo"><a href="index.html">OneZ <span>Bangladesh</span></a></h1>
+      <div class="search">
+        <input id="search-input" placeholder="Search for products, brands and more">
+        <button id="search-btn">Search</button>
+      </div>
+      <nav class="top-nav">
+        <a href="products.html">All</a>
+        <a href="#">Deals</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <button id="cart-btn">Cart (<span id="cart-count">0</span>)</button>
+      </nav>
+    </div>
+    <div class="category-bar">
+      <div class="container">
+        <a href="#" class="cat">Electronics</a>
+        <a href="#" class="cat">Fashion</a>
+        <a href="#" class="cat">Grocery</a>
+        <a href="#" class="cat">Mobile & Gadgets</a>
+        <a href="#" class="cat">Home & Furniture</a>
+        <a href="#" class="cat">Beauty & Health</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-left">
+        <h2>Shop the best deals on OneZ</h2>
+        <p>Electronics, Fashion, Home, Grocery and more — all in one place.</p>
+        <a class="btn" href="products.html">Start Shopping</a>
+      </div>
+      <div class="hero-right">
+        <img src="images/hero.svg" alt="hero">
+      </div>
+    </section>
+
+    <section class="deals">
+      <h3>Top Deals</h3>
+      <div class="product-grid" id="featured-list"></div>
+    </section>
+
+    <section class="categories">
+      <h3>Shop by Category</h3>
+      <div class="cats-grid">
+        <div class="cat-card"><img src="images/cat-electronics.svg"><div>Electronics</div></div>
+        <div class="cat-card"><img src="images/cat-fashion.svg"><div>Fashion</div></div>
+        <div class="cat-card"><img src="images/cat-grocery.svg"><div>Grocery</div></div>
+        <div class="cat-card"><img src="images/cat-mobile.svg"><div>Mobile & Gadgets</div></div>
+        <div class="cat-card"><img src="images/cat-home.svg"><div>Home & Furniture</div></div>
+        <div class="cat-card"><img src="images/cat-beauty.svg"><div>Beauty & Health</div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> OneZ Bangladesh — ATOZ Zone</p>
+    </div>
+  </footer>
+
+  <div id="cart-modal" class="modal hidden">
+    <div class="modal-content">
+      <h4>Your Cart</h4>
+      <div id="cart-items"></div>
+      <div class="modal-actions">
+        <button id="checkout-btn" class="btn">Checkout</button>
+        <button id="close-cart" class="btn ghost">Close</button>
+      </div>
+    </div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
